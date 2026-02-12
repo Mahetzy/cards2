@@ -1,0 +1,143 @@
+body{
+    background:linear-gradient( to right,#dbd5e6, #aca7b4);
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    display: flex;
+    font-family: Arial, sans-serif;
+}
+
+.card_1{
+    width: 350px;
+    border: 3px solid black;
+    overflow: hidden;
+    height: 380px;
+    margin: 0 30px;
+}
+
+.card_1 img{
+    width: 100px;
+    height: auto;
+    padding-left: 120px;
+    margin-top: 40px;
+}
+
+.content_card1{
+    padding: 40px;
+    margin-left: -20px;
+    text-align: center;
+}
+
+.content_card1 h1{
+    margin: 10px 0;
+    font-size: 40px;
+}
+
+.content_card1 p{
+    font-size: 20px;
+    padding-bottom: -40px;
+    line-height: 1.1;
+}
+
+.content_card1 a{
+    color: white;
+    background-color: black;
+    border-radius: 25px;
+    text-decoration: none;
+    width: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    margin: auto;  
+}
+
+.card_2{
+    width: 350px;
+    border: 3px solid black;
+    overflow: hidden;
+    height: 380px;
+    margin: 0 30px;
+}
+
+.card_2 img{
+    width: 100px;
+    height: auto;
+    padding-left: 130px;
+    margin-top: 35px;
+}
+
+.content_card2{
+    padding: 20px;
+    margin-left: 8px;
+    text-align: center;
+}
+
+.content_card2 h1{
+    margin: 10px 0;
+    font-size: 40px;
+}
+
+.content_card2 p{
+    font-size: 20px;
+    padding-bottom: -40px;
+    line-height: 1.1;
+}
+
+.content_card2 a{
+    color: white;
+    background-color: black;
+    border-radius: 25px;
+    text-decoration: none;
+    width: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    margin: auto;
+}
+
+.card_3{
+    width: 350px;
+    border: 3px solid black;
+    overflow: hidden;
+    height: 380px;
+    margin: 0 30px;
+}
+
+.card_3 img{
+    width: 100px;
+    height: auto;
+    padding-left: 120px;
+    margin-top: 25px;
+}
+
+.content_card3{
+    padding: 10px;
+    margin-left: -10px;
+    text-align: center;
+}
+
+.content_card3 h1{
+    margin: 10px 0;
+    font-size: 40px;
+}
+
+.content_card3 p{
+    font-size: 20px;
+    padding-bottom: -40px;
+    line-height: 1.1;
+}
+
+.content_card3 a{
+    color: white;
+    background-color: black;
+    border-radius: 25px;
+    text-decoration: none;
+    width: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    margin: auto; 
+}
